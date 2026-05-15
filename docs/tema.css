@@ -1,0 +1,35 @@
+/* @theme prog-modular */
+@import 'default';
+
+section {
+  font-size: 20px;
+  font-family: "Times New Roman", Times, serif;
+  text-align: left;
+}
+
+h1 {
+  color: #1a5276;
+  text-align: center;
+}
+
+h2 {
+  color: #2e86c1;
+}
+
+section.portada {
+  background-color: #1a5276;
+  text-align: center;
+}
+
+section.portada h1 {
+  color: white;
+}
+
+table {
+  border: 1px solid #2e86c1;
+}
+
+th {
+  background-color: #2e86c1;
+  color: white;
+}

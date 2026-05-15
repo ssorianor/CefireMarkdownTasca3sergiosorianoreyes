@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="None">
+        
+        
+        <link rel="shortcut icon" href="img/favicon.ico">
+        <title>Programación Modular</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
+        <link href="css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body class="homepage">
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href=".">Programación Modular</a>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#programacion-modular" class="nav-link">Programación Modular</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#indice" class="nav-link">Índice</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#1-introduccion" class="nav-link">1. Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2-caracteristicas" class="nav-link">2. Características</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3-estructura-modular" class="nav-link">3. Estructura modular</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#4-funciones" class="nav-link">4. Funciones</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#5-resumen-de-conceptos-clave" class="nav-link">5. Resumen de conceptos clave</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<!-- _class: portada -->
+<!-- _paginate: false -->
+
+<h1 id="programacion-modular">Programación Modular</h1>
+<p>Curso 2025 - 2026  </p>
+<hr />
+<h2 id="indice">Índice</h2>
+<ol>
+<li><a href="#1-introducción">Introducción</a>  </li>
+<li><a href="#2-características">Características</a>  </li>
+<li><a href="#3-estructura-modular">Estructura modular</a>  </li>
+<li><a href="#4-funciones">Funciones</a>  </li>
+<li><a href="#5-resumen-de-conceptos-clave">Resumen de conceptos clave</a></li>
+</ol>
+<hr />
+<h2 id="1-introduccion">1. Introducción</h2>
+<p>La programación modular es un modelo de programación que consiste en dividir un programa en módulos o subprogramas con el fin de hacerlo más legible y manejable.</p>
+<p><img alt="Imatge1" src="DescompModular.jpg" /></p>
+<p>Es una evolución de la programación estructurada para problemas más grandes y complejos.</p>
+<hr />
+<h3 id="division-de-problemas">División de problemas</h3>
+<p>Un problema complejo es dividido en varios subproblemas más simples.</p>
+<p>Los subproblemas pueden dividirse en otros hasta obtener subproblemas lo suficientemente sencillos.</p>
+<p><strong>Técnica: Divide y vencerás</strong></p>
+<p>Ejemplo: Programa para convertir temperaturas</p>
+<p><img alt="Imatge2 w:500px" src="ProgModEjemploConversorTemperaturas.png" /></p>
+<hr />
+<h3 id="ventajas">Ventajas</h3>
+<ul>
+<li>Reduce la complejidad de un programa  </li>
+<li>Reutilización del código  </li>
+<li>Mejora la claridad y legibilidad del código  </li>
+<li>Mejora el diseño y la depuración  </li>
+<li>Facilita el mantenimiento  </li>
+<li>Permite la multiprogramación  </li>
+</ul>
+<hr />
+<h2 id="2-caracteristicas">2. Características</h2>
+<h3 id="independencia-funcional">Independencia funcional</h3>
+<ul>
+<li>:white_check_mark: Un módulo debe realizar una única tarea  </li>
+<li>:white_check_mark: Comunicarse lo menos posible con otros módulos  </li>
+<li>:white_check_mark: Dividir hasta lograr independencia adecuada  </li>
+</ul>
+<h3 id="criterios">Criterios</h3>
+<ul>
+<li><strong>Acoplamiento</strong>: dependencia entre módulos  </li>
+<li><strong>Cohesión</strong>: relación interna del módulo  </li>
+</ul>
+<hr />
+<h3 id="acoplamiento">Acoplamiento</h3>
+<h4 id="acoplamiento-normal">Acoplamiento normal</h4>
+<ul>
+<li>Datos: intercambio de datos simples  </li>
+<li>Estampado: estructuras compuestas  </li>
+<li>Control: flags para lógica  </li>
+</ul>
+<h4 id="otros-tipos">Otros tipos</h4>
+<ul>
+<li>Global: comparten memoria  </li>
+<li>Por contenido: acceso directo a datos internos  </li>
+</ul>
+<p><strong>Recomendado: Acoplamiento por datos</strong></p>
+<hr />
+<h3 id="cohesion">Cohesión</h3>
+<p>Tipos de cohesión:</p>
+<ul>
+<li>Funcional  </li>
+<li>Secuencial  </li>
+<li>Comunicacional  </li>
+<li>Procedural  </li>
+<li>Temporal  </li>
+<li>Lógica  </li>
+<li>Casual  </li>
+</ul>
+<p><strong>Recomendado: Funcional, secuencial o comunicacional</strong></p>
+<hr />
+<h2 id="3-estructura-modular">3. Estructura modular</h2>
+<p>Un módulo se compone de:</p>
+<ul>
+<li><strong>Interfaz</strong>: entrada y salida de datos  </li>
+<li><strong>Implementación</strong>: operaciones internas  </li>
+</ul>
+<p>Desde fuera es una <strong>caja negra</strong>, concepto de <strong>abstracción</strong>.</p>
+<hr />
+<h2 id="4-funciones">4. Funciones</h2>
+<ul>
+<li>Existe un módulo principal (<strong>main</strong>)  </li>
+<li>Gestiona subalgoritmos  </li>
+<li>Los subalgoritmos son llamados desde un módulo padre  </li>
+<li>Los módulos hijos devuelven resultados  </li>
+</ul>
+<p><img alt="Imatge3" src="subalgoritmo.png" /></p>
+<hr />
+<h3 id="subprogramas">Subprogramas</h3>
+<p>Los subprogramas se llaman funciones y procedimientos.</p>
+<p>Un subprograma:</p>
+<ol>
+<li>Acepta datos de entrada  </li>
+<li>Procesa los datos  </li>
+<li>Devuelve resultados  </li>
+</ol>
+<p>El algoritmo principal construye la solución global.</p>
+<hr />
+<h3 id="diferencias">Diferencias</h3>
+<ul>
+<li><strong>Funciones</strong>: devuelven un resultado  </li>
+<li><strong>Procedimientos</strong>: no devuelven valor  </li>
+</ul>
+<p>En Java:</p>
+<ul>
+<li>Los procedimientos devuelven <code>void</code>  </li>
+</ul>
+<p>Los datos se reciben mediante argumentos.</p>
+<hr />
+<h3 id="ejemplo">Ejemplo</h3>
+<p>Algoritmo que pide el radio de una circunferencia y devuelve:</p>
+<ul>
+<li>Área  </li>
+<li>Longitud  </li>
+</ul>
+<p><img alt="Imatge4" src="ejemplo_radio.png" /></p>
+<hr />
+<h3 id="ejemplo-sin-funciones">Ejemplo sin funciones</h3>
+<pre><code class="language-java">final double PI = 3.141592;
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    double radio = sc.nextDouble(); 
+    double area = PI * radio * radio;
+    double longitud = 2 * PI * radio;
+    System.out.println(&quot;El área es: &quot;+area);
+    System.out.println(&quot;La longitud es: &quot;+longitud);
+}
+</code></pre>
+<hr />
+<h3 id="ejemplo-con-funciones">Ejemplo con funciones</h3>
+<pre><code class="language-java">final double PI = 3.141592;
+
+public static double Area (double radio) { 
+    return PI * radio * radio;
+}
+
+public static double Circunferencia (double radio) {
+    return 2 * PI * radio;
+}
+
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    double radio = sc.nextDouble(); 
+    double area = Area(radio);
+    double longitud = Circunferencia(radio);
+    System.out.println(&quot;El área es: &quot;+area);
+    System.out.println(&quot;La longitud es: &quot;+longitud);
+}
+</code></pre>
+<hr />
+<h2 id="5-resumen-de-conceptos-clave">5. Resumen de conceptos clave</h2>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Descripción</th>
+<th>Recomendación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modularidad</td>
+<td>División de un programa en módulos independientes</td>
+<td>Dividir problemas grandes</td>
+</tr>
+<tr>
+<td>Acoplamiento</td>
+<td>Nivel de dependencia entre módulos</td>
+<td>Bajo (mejor por datos)</td>
+</tr>
+<tr>
+<td>Cohesión</td>
+<td>Grado de relación entre elementos de un módulo</td>
+<td>Alta (funcional o secuencial)</td>
+</tr>
+<tr>
+<td>Interfaz</td>
+<td>Parte del módulo que define entradas y salidas</td>
+<td>Clara y bien definida</td>
+</tr>
+<tr>
+<td>Implementación</td>
+<td>Lógica interna del módulo</td>
+<td>Oculta (abstracción)</td>
+</tr>
+<tr>
+<td>Función</td>
+<td>Subprograma que devuelve un valor</td>
+<td>Usar para cálculos</td>
+</tr>
+<tr>
+<td>Procedimiento</td>
+<td>Subprograma que no devuelve valor (<code>void</code> en Java)</td>
+<td>Usar para acciones</td>
+</tr>
+<tr>
+<td>Abstracción</td>
+<td>Ocultar detalles internos mostrando solo lo necesario</td>
+<td>Pensar en módulos como "caja negra"</td>
+</tr>
+</tbody>
+</table></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = ".",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-05-15 15:13:32.198158+00:00
+-->
